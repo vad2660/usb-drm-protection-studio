@@ -1,0 +1,19 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+env/
+
+# PyInstaller / Сборка
+build/
+dist/
+*.spec
+
+# Ключи и конфиденциальные файлы
+*.dpapi
+*.key
+*.private
+"@ | Set-Content -Encoding UTF8 .gitignore

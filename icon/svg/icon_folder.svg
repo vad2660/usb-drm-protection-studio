@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="disk" x1="24" y1="20" x2="224" y2="242" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#70B5FF"/>
+      <stop offset=".48" stop-color="#2875E8"/>
+      <stop offset="1" stop-color="#123A9A"/>
+    </linearGradient>
+    <linearGradient id="face" x1="64" y1="45" x2="190" y2="209" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#599BFF"/>
+      <stop offset=".58" stop-color="#2870E8"/>
+      <stop offset="1" stop-color="#174BB8"/>
+    </linearGradient>
+    <linearGradient id="folder" x1="79" y1="91" x2="177" y2="165" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCEBFF"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 .09 0 0 0 0 .38 0 0 0 0 1 0 0 0 .55 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="6"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="128" cy="128" r="111" fill="#1678FF" opacity=".24" filter="url(#glow)"/>
+  <circle cx="128" cy="124" r="108" fill="url(#disk)" stroke="#8BC5FF" stroke-opacity=".72" stroke-width="4" filter="url(#shadow)"/>
+  <circle cx="128" cy="124" r="98" fill="url(#face)" stroke="#9BCBFF" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M50 103c12-34 42-59 78-64" fill="none" stroke="#E6F4FF" stroke-opacity=".34" stroke-width="5" stroke-linecap="round"/>
+  <path d="M82 91h34l12 13h44c7 0 12 5 12 12v48c0 7-5 12-12 12H83c-7 0-12-5-12-12v-61c0-7 4-12 11-12Z" fill="#0E4EBB" opacity=".45" transform="translate(0 5)"/>
+  <path d="M82 87h34l12 13h44c7 0 12 5 12 12v48c0 7-5 12-12 12H83c-7 0-12-5-12-12v-61c0-7 4-12 11-12Z" fill="url(#folder)" filter="url(#glow)"/>
+  <path d="M83 87h32l9 10H73v-1c0-5 4-9 10-9Z" fill="#FFFFFF"/>
+</svg>
